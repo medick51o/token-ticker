@@ -1,18 +1,18 @@
 {
   "schema_version": 2,
-  "generated_at": "2026-12-05T16:00:03Z",
-  "featured_total": 39411945397,
+  "generated_at": "2026-12-06T16:00:03Z",
+  "featured_total": 39478260349,
   "unit": "tokens",
-  "context_caption": "39,411,945,397 tokens across Claude Code, ChatGPT, Cursor and earlier usage",
+  "context_caption": "39,478,260,349 tokens across Claude Code, ChatGPT, Cursor and earlier usage",
   "components": {
     "claude_code": {
       "label": "Claude Code",
       "company": "Anthropic",
       "icon": "company-anthropic",
-      "tokens": 22636320254,
+      "tokens": 22702635206,
       "source_kind": "local_cli_banked",
-      "snapshot_date": "2026-12-05",
-      "snapshot_label": "CLI bank Dec 5, 2026",
+      "snapshot_date": "2026-12-06",
+      "snapshot_label": "CLI bank Dec 6, 2026",
       "color": "#f0bb97"
     },
     "codex_cli": {
@@ -79,7 +79,7 @@
       "tokens": 6364505663,
       "source_kind": "frozen_bank_carry",
       "snapshot_date": null,
-      "snapshot_label": "Carried in Dec 5, 2026 CLI bank",
+      "snapshot_label": "Carried in Dec 6, 2026 CLI bank",
       "color": "#d4bc83"
     }
   },
@@ -104,12 +104,12 @@
     }
   ],
   "cli_summary": {
-    "cli_bank_total": 30961071008,
-    "sessions_recorded": 1304,
+    "cli_bank_total": 31027385960,
+    "sessions_recorded": 1306,
     "started": "2026-05-31",
-    "as_of": "2026-12-05T16:00:03Z",
-    "as_of_label": "Dec 5, 2026",
-    "claude_as_of": "2026-12-05T16:00:03Z",
+    "as_of": "2026-12-06T16:00:03Z",
+    "as_of_label": "Dec 6, 2026",
+    "claude_as_of": "2026-12-06T16:00:03Z",
     "codex_as_of": "2026-12-05T16:00:03Z",
     "monthly": [
       {
@@ -146,7 +146,7 @@
       },
       {
         "month": "2026-12",
-        "tokens": 77278182
+        "tokens": 143593134
       }
     ]
   },
@@ -161,6 +161,6 @@
     "source_sha256": "b5e29d368c65eaa88893791d9b64bec8ab2660eca88afe22dc0d692ce2168c6d"
   },
   "methodology": {
-    "summary": "Counts come from two measured sources: local CLI session logs saved through Dec 5, 2026 (including cached input tokens) and Cursor's official usage CSV export through Nov 7, 2026 (1,899 blank-token rows excluded). Grok Bot, other cloud agents, and other Cursor usage are parts of the Cursor total and are never added twice. Nothing estimated enters the token totals, and the numbers animate briefly once on load rather than streaming live. The sources are separate snapshots, so some overlap between them is possible."
+    "summary": "Counts come from two measured sources: local CLI session logs saved through Dec 6, 2026 (including cached input tokens) and Cursor's official usage CSV export through Nov 7, 2026 (1,899 blank-token rows excluded). Grok Bot, other cloud agents, and other Cursor usage are parts of the Cursor total and are never added twice. Nothing estimated enters the token totals, and the numbers animate briefly once on load rather than streaming live. The sources are separate snapshots, so some overlap between them is possible."
   }
 }
